@@ -102,7 +102,7 @@ const MEM_BANK = {
        pic: "A harp with broken strings leans against the wall; a man sits beside it singing softly, while rain falls outside the window." },
   31: { ask: ["Job says that the one who made him in the womb also made whom?", 15, 15], cloze: ["made me in the womb", "make him"],
        keys: [["Covenant", "I made a covenant with my eyes", "31:1–12"], ["Equal", "Didn’t he who made me in the womb make him?", "31:13–23"], ["Gold", "I have not made gold my hope, nor put my confidence in fine gold", "31:24–40"]],
-       pic: "A man ties a thin cord in front of his own eyes; with his other hand he eats at the same table, sitting side by side with his servant." },
+       pic: "A man ties a thin cord in front of his own eyes; in another scene, he sits eating at one table with his servant and an orphan." },
   32: { ask: ["According to Elihu, what gives man understanding?", 8, 8], cloze: ["a spirit in man", "Spirit of the Almighty"],
        keys: [["Anger", "Elihu’s anger burns against Job and the three friends", "32:1–5"], ["Spirit", "There is a spirit in man, and the Spirit of the Almighty gives understanding", "32:6–10"], ["Frank", "I will not respect any man’s person, nor flatter anyone", "32:11–22"]],
        pic: "A young man stands up before four seated elders; there is a ring of faint light on his chest, and he raises his hand to speak.",
